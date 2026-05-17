@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Chatgroup_Assignment\\Chatgroup_Assignment.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ChatClient\\ChatClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

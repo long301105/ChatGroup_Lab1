@@ -1,0 +1,14 @@
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\bin\Debug\net8.0\Chatgroup_Assignment.exe
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\bin\Debug\net8.0\Chatgroup_Assignment.deps.json
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\bin\Debug\net8.0\Chatgroup_Assignment.runtimeconfig.json
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\bin\Debug\net8.0\Chatgroup_Assignment.dll
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\bin\Debug\net8.0\Chatgroup_Assignment.pdb
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\obj\Debug\net8.0\Chatgroup_Assignment.GeneratedMSBuildEditorConfig.editorconfig
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\obj\Debug\net8.0\Chatgroup_Assignment.AssemblyInfoInputs.cache
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\obj\Debug\net8.0\Chatgroup_Assignment.AssemblyInfo.cs
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\obj\Debug\net8.0\Chatgroup_Assignment.csproj.CoreCompileInputs.cache
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\obj\Debug\net8.0\Chatgroup_Assignment.dll
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\obj\Debug\net8.0\refint\Chatgroup_Assignment.dll
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\obj\Debug\net8.0\Chatgroup_Assignment.pdb
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\obj\Debug\net8.0\Chatgroup_Assignment.genruntimeconfig.cache
+D:\FPTU\2026\SUMMER26\Chatgroup_Assignment\Chatgroup_Assignment\obj\Debug\net8.0\ref\Chatgroup_Assignment.dll
